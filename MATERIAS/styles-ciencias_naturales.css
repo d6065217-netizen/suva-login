@@ -1,0 +1,77 @@
+/* ===============================
+   CIENCIAS SOCIALES – FIX REAL
+   (rompe el CSS general)
+================================ */
+
+.content .activities-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    margin-top: 30px;
+}
+
+/* 🔥 ESTO ES CLAVE */
+.content .activities-grid > .activity-card {
+    width: auto !important;
+    max-width: none !important;
+}
+
+/* TARJETAS */
+.activity-card {
+    background: #f7f9ec;
+    padding: 26px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+.activity-card h3 {
+    color: #0D5EA8;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.activity-card p {
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 18px;
+}
+
+/* BOTÓN */
+.activity-btn {
+    display: inline-block;
+    background: #0D5EA8;
+    color: #fff;
+    padding: 10px 26px;
+    border-radius: 999px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.activity-btn:hover {
+    background: #083D77;
+}
+
+/* VOLVER */
+.back-area {
+    margin-top: 30px;
+}
+
+.back-area a {
+    font-size: 14px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.back-area a:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   MOBILE
+================================ */
+@media (max-width: 768px) {
+    .content .activities-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
